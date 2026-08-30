@@ -1,0 +1,1 @@
+webpack-internal:///node_modules/@studio-freight/lenis/dist/lenis.mjs

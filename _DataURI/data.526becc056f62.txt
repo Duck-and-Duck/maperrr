@@ -1,0 +1,1 @@
+webpack-internal:///src/main-square/main-square.js
